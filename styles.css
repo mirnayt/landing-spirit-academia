@@ -158,10 +158,42 @@
   z-index: 1;
 }
 
-.spirit-landing .spirit-tagline {
-  font-size: 0.8125rem;
-  line-height: 1.55;
-  letter-spacing: 0.06em;
+.spirit-landing .spirit-hero__brand {
+  position: relative;
+  margin: 0 auto 2rem;
+  padding: 0 1rem 1.75rem;
+  max-width: 22rem;
+}
+
+.spirit-landing .spirit-hero__brand::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3.5rem;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--spirit-accent), transparent);
+  opacity: 0.75;
+}
+
+.spirit-landing .spirit-hero__logo {
+  display: block;
+  margin: 0 auto;
+  max-width: min(260px, 78vw);
+  width: auto;
+  height: auto;
+}
+
+.spirit-landing .spirit-hero__intro {
+  max-width: 34rem;
+  margin: 0 auto 1.5rem;
+}
+
+.spirit-landing .spirit-hero__eyebrow {
+  font-size: 0.6875rem;
+  line-height: 1.5;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--spirit-accent);
   max-width: 28rem;
